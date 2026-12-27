@@ -1,0 +1,119 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Velvet Café Bistrô | Calhau, São Luís</title><meta name="description" content="Café, sanduíche e sobremesa na Av. Litorânea. Peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rufina:wght@400;700&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--esp:#24140d;--bord:#6e1020;--bord2:#4d0a16;--cre:#f6ead8;--cara:#e2a95e;--tx:#2a1810;--m:22px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.55 "Hanken Grotesk",sans-serif;color:var(--tx);background:var(--cre)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Rufina,serif;font-weight:700;line-height:1.08}
+.sec{padding:72px var(--m)}
+.in{max-width:1100px;margin:0 auto}
+.lab{font:700 12px/1 "Hanken Grotesk";letter-spacing:.16em;text-transform:uppercase;color:var(--bord);display:block;margin-bottom:14px}
+.esc .lab,.hero .lab{color:var(--cara)}
+h2{font-size:clamp(32px,8vw,52px);margin-bottom:28px}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;background:var(--bord);color:var(--cre);font:700 16px "Hanken Grotesk";text-decoration:none;border-radius:4px}
+.bt.cl{background:var(--cara);color:var(--esp)}
+.hero{background:var(--bord);color:var(--cre);display:grid;grid-template-columns:minmax(0,1fr)}
+.hero .pic0{aspect-ratio:1/1;overflow:hidden}.hero .pic0 img{width:100%;height:100%;object-fit:cover}
+.hero .tx{padding:44px var(--m) 56px}
+.hero h1{font-size:clamp(40px,11vw,76px);margin-bottom:18px}
+.hero h1 em{font-style:normal;color:var(--cara)}
+.hero p{max-width:30em;margin-bottom:28px;font-size:18px;opacity:.95}
+.faixa{background:var(--esp);color:var(--cara);padding:26px var(--m);text-align:center;font:700 19px/1.4 Rufina,serif}
+.faixa span{display:block;color:var(--cre);font:400 15px "Hanken Grotesk";margin-top:4px}
+.item{display:grid;grid-template-columns:minmax(0,1fr);margin-bottom:44px;background:#fff8ec;border-radius:6px;overflow:hidden}
+.item .pic{aspect-ratio:4/5}.item .pic img{width:100%;height:100%;object-fit:cover}
+.item .tx{padding:28px 24px 32px}
+.num{font:700 14px Rufina;color:var(--bord);letter-spacing:.1em;display:block;margin-bottom:10px}
+.item h3{font-size:30px;margin-bottom:12px}.item p{margin-bottom:22px}
+.esc{background:var(--esp);color:var(--cre)}
+.frase{background:var(--bord2);color:var(--cre);text-align:center;padding:96px var(--m)}
+.frase p{font:700 clamp(28px,7.4vw,48px)/1.2 Rufina,serif;max-width:17em;margin:0 auto}
+.loja{display:grid;gap:22px;grid-template-columns:minmax(0,1fr)}
+.loja .pic{aspect-ratio:4/3}.loja .pic img{width:100%;height:100%;object-fit:cover;border-radius:4px}
+.loja p{margin-bottom:16px;max-width:34em}
+.galeria{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.g{aspect-ratio:1/1;overflow:hidden;border-radius:4px}.g img{width:100%;height:100%;object-fit:cover}
+.dep{display:grid;gap:22px;grid-template-columns:minmax(0,1fr)}
+.dep blockquote{background:rgba(246,234,216,.08);border-left:4px solid var(--cara);padding:28px 24px;font:400 21px/1.5 Rufina,serif}
+.dep cite{display:block;margin-top:16px;font:500 14px "Hanken Grotesk";color:var(--cara);font-style:normal}
+form{display:grid;gap:16px;background:#fff8ec;padding:28px 22px;border-radius:6px}
+fieldset{border:0;padding:0;display:grid;gap:10px}legend{font:700 22px Rufina;margin-bottom:12px}
+fieldset label{display:flex;gap:12px;align-items:center;min-height:52px;padding:0 16px;border:2px solid #dbc7aa;border-radius:4px;background:var(--cre)}
+fieldset label:has(input[type=checkbox]:checked){background:var(--bord);border-color:var(--bord);color:var(--cre)}
+fieldset label:has(:focus-visible){outline:3px solid var(--cara);outline-offset:2px}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--cara)}
+input[type=text]{width:100%;min-height:52px;padding:0 14px;border:2px solid #dbc7aa;border-radius:4px;font:inherit;background:#fff}
+[data-msg]{padding:16px;background:var(--cre);border-radius:4px;font-size:15px}
+details{border-bottom:1px solid rgba(246,234,216,.25)}
+summary{cursor:pointer;padding:22px 0;font:700 21px Rufina;list-style:none}summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;color:var(--cara)}details[open] summary::after{content:"\2212"}
+details p{padding-bottom:22px;max-width:34em}
+.hor{display:grid;gap:30px;grid-template-columns:minmax(0,1fr)}
+.hor table{border-collapse:collapse;width:100%}.hor td{padding:12px 0;border-bottom:1px solid #d9c3a3}.hor td:last-child{text-align:right;font-weight:700}
+.end{font:700 24px/1.3 Rufina;margin-bottom:12px}
+footer{background:var(--esp);color:var(--cre);padding:40px var(--m) 130px;text-align:center;font-size:15px}
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:20;transform:translateY(170%);transition:transform .35s cubic-bezier(.23,1,.32,1)}
+.fixo.on{transform:none}.fixo .bt{width:100%;background:var(--cara);color:var(--esp);box-shadow:0 6px 20px rgba(0,0,0,.3)}
+@media(min-width:860px){
+ .hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(100vh,760px)}
+ .hero .pic0{aspect-ratio:auto;order:2}.hero .tx{order:1;align-self:center;padding:60px 56px}
+ .item{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}.item.rev .pic{order:2}
+ .item .pic{aspect-ratio:auto;min-height:480px}.item .tx{align-self:center;padding:48px}
+ .loja{grid-template-columns:repeat(3,minmax(0,1fr))}.galeria{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .dep,.hor{grid-template-columns:repeat(2,minmax(0,1fr))}.fixo{display:none}
+}
+@media(prefers-reduced-motion:reduce){.fixo{transition:none}}
+</style></head><body>
+<header class="hero"><div class="pic0"><img src="img/sanduiche.jpg" alt="Sanduíche com refri e suco no prato da casa" width="1200" height="1200" fetchpriority="high"></div>
+<div class="tx"><span class="lab" data-abre="0">Velvet Café Bistrô · Calhau, São Luís</span>
+<h1 data-abre="1">Sanduíche, café e <em>sobremesa</em> na Litorânea.</h1>
+<p data-abre="2">Na Av. Litorânea, mesa pra quem quer lanchar com calma. Escolha o que vai hoje e mande o pedido pelo WhatsApp.</p>
+<div data-abre="3"><a data-btn class="bt cl" href="#pedido">Montar meu pedido</a></div></div></header>
+<div class="faixa">Nota 4,5 no Google<span>580 avaliações de quem já passou por aqui</span></div>
+<section class="sec" id="cardapio"><div class="in"><span class="lab">O que tem na mesa</span><h2>Seis pedidos para começar</h2>
+<article class="item " data-entra="foto"><div class="pic"><img src="img/sanduiche.jpg" alt="Sanduíche" width="900" height="1000" loading="lazy"></div>
+<div class="tx"><span class="num">01</span><h3>Sanduíche</h3><p>Pão com grãos, folha e tomate, servido no prato com o refri gelado ao lado. Pra almoçar ou lanchar sem pressa.</p><a data-btn class="bt" href="https://wa.me/5598985384792?text=Oi%2C%20Velvet%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Sandu%C3%ADche.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="item rev" data-entra="foto"><div class="pic"><img src="img/red.jpg" alt="Sobremesa red velvet" width="900" height="1000" loading="lazy"></div>
+<div class="tx"><span class="num">02</span><h3>Sobremesa red velvet</h3><p>Bolo vermelho com chantilly e fio de caramelo, no prato da casa. Pra fechar a tarde com algo doce.</p><a data-btn class="bt" href="https://wa.me/5598985384792?text=Oi%2C%20Velvet%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20sobremesa%20red%20velvet.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="item " data-entra="foto"><div class="pic"><img src="img/shake.jpg" alt="Milkshake de chocolate" width="900" height="1000" loading="lazy"></div>
+<div class="tx"><span class="num">03</span><h3>Milkshake de chocolate</h3><p>Copo alto com chantilly e calda de chocolate escorrendo. Pra esfriar o calor da Litorânea.</p><a data-btn class="bt" href="https://wa.me/5598985384792?text=Oi%2C%20Velvet%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20milkshake%20de%20chocolate.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="item rev" data-entra="foto"><div class="pic"><img src="img/capp.jpg" alt="Café com chantilly" width="900" height="1000" loading="lazy"></div>
+<div class="tx"><span class="num">04</span><h3>Café com chantilly</h3><p>Servido na xícara da casa, com chantilly por cima. Pra quem quer um café mais cheio de graça.</p><a data-btn class="bt" href="https://wa.me/5598985384792?text=Oi%2C%20Velvet%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20caf%C3%A9%20com%20chantilly.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="item " data-entra="foto"><div class="pic"><img src="img/croissant.jpg" alt="Croissant de morango" width="900" height="1000" loading="lazy"></div>
+<div class="tx"><span class="num">05</span><h3>Croissant de morango</h3><p>Croissant com morango e fio de chocolate, com um café do lado. Pra lanchar com calma.</p><a data-btn class="bt" href="https://wa.me/5598985384792?text=Oi%2C%20Velvet%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20croissant%20de%20morango.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="item rev" data-entra="foto"><div class="pic"><img src="img/cafe.jpg" alt="Café preto" width="900" height="1000" loading="lazy"></div>
+<div class="tx"><span class="num">06</span><h3>Café preto</h3><p>Na xícara branca com o logo da casa. Pra começar o dia ou acompanhar o doce.</p><a data-btn class="bt" href="https://wa.me/5598985384792?text=Oi%2C%20Velvet%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20caf%C3%A9%20preto.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+</div></section>
+<section class="frase"><p data-palavras>Café quente, doce na mesa e um lugar pra colocar o papo em dia.</p></section>
+<section class="sec"><div class="in"><span class="lab">A casa</span><h2>Mesas de madeira, vitrine de doces e luz amarela</h2>
+<div class="loja"><div class="pic" data-entra="foto"><div class="pic"><img src="img/loja.jpg" alt="Salão do Velvet com mesas e vitrine" loading="lazy" width="1000" height="750"></div></div>
+<div class="pic" data-entra="foto"><div class="pic"><img src="img/salao.jpg" alt="Salão visto da mesa" loading="lazy" width="1000" height="750"></div></div>
+<div><p>O Velvet fica na Avenida Litorânea, no Calhau. Tem mesa de sobra para encontrar a turma, e a vitrine fica logo ali no balcão.</p><p>Chegou? Escolha uma mesa, olhe a vitrine e peça. Se preferir adiantar, mande o pedido antes pelo WhatsApp.</p><a data-btn class="bt" href="https://maps.google.com/?cid=2561701687548678473" target="_blank" rel="noopener">Ver no mapa</a></div></div></div></section>
+<section class="sec" style="padding-top:0"><div class="in"><span class="lab">Da mesa deles para a sua</span><h2>Um pouco de tudo</h2><div class="galeria"><div class="g"><img src="img/sand-prato.jpg" alt="" loading="lazy" width="600" height="600"></div><div class="g"><img src="img/red-prato.jpg" alt="" loading="lazy" width="600" height="600"></div><div class="g"><img src="img/sand-lata.jpg" alt="" loading="lazy" width="600" height="600"></div><div class="g"><img src="img/croi-perto.jpg" alt="" loading="lazy" width="600" height="600"></div><div class="g"><img src="img/capp.jpg" alt="" loading="lazy" width="600" height="600"></div><div class="g"><img src="img/shake.jpg" alt="" loading="lazy" width="600" height="600"></div><div class="g"><img src="img/cafe.jpg" alt="" loading="lazy" width="600" height="600"></div><div class="g"><img src="img/vitrine-loja.jpg" alt="" loading="lazy" width="600" height="600"></div></div></div></section>
+<section class="sec esc"><div class="in"><span class="lab">Quem deu 5 estrelas</span><h2>O que dizem no Google</h2><div class="dep">
+<blockquote>Ambiente super agradável para encontros casuais para colocar os papos em dias!<cite>Amanda M., no Google</cite></blockquote>
+<blockquote>Ambiente agradável, atendimento excelente e com um cardápio com opções saborosas, até o momento em minhas várias visitas ao local nada me desagradou.<cite>Mateus R., no Google</cite></blockquote></div></div></section>
+<section class="sec" id="pedido"><div class="in" style="max-width:640px"><span class="lab">Pedido rápido</span><h2>Monte o seu pedido</h2>
+<form data-pedido="5598985384792" data-oi="Oi, Velvet! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="Sanduíche" checked>Sanduíche</label><label><input type="checkbox" value="Sobremesa red velvet">Sobremesa red velvet</label><label><input type="checkbox" value="Milkshake de chocolate">Milkshake de chocolate</label><label><input type="checkbox" value="Café com chantilly">Café com chantilly</label><label><input type="checkbox" value="Croissant de morango">Croissant de morango</label><label><input type="checkbox" value="Café preto">Café preto</label></fieldset>
+<label for="det" style="font-weight:700">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Velvet! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="bt" href="https://wa.me/5598985384792" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="sec esc"><div class="in" style="max-width:720px"><span class="lab">Dúvidas</span><h2>Antes de pedir</h2>
+<details><summary>Como faço o pedido?</summary><p>Marque o que quer acima e toque em enviar. A mensagem já vai pronta para o WhatsApp do Velvet.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, pelo WhatsApp.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>De segunda a sexta, das 13h às 20h. Sábado e domingo, das 8h às 20h.</p></details>
+<details><summary>Dá para ir aí?</summary><p>Dá. Fica na Av. Litorânea, 50B, no Calhau, em São Luís.</p></details></div></section>
+<section class="sec"><div class="in hor"><div><span class="lab">Onde e quando</span><h2>Venha tomar um café</h2><p class="end">Av. Litorânea, 50B<br>Calhau, São Luís - MA<br>65071-377</p><p style="margin-bottom:22px">WhatsApp: (98) 98538-4792</p><a data-btn class="bt" href="https://wa.me/5598985384792?text=Oi%2C%20Velvet%21%20Vim%20pelo%20site." target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+<table><tr><td>Segunda a sexta</td><td>13:00 – 20:00</td></tr><tr><td>Sábado</td><td>08:00 – 20:00</td></tr><tr><td>Domingo</td><td>08:00 – 20:00</td></tr></table></div></section>
+<footer>Velvet Café Bistrô · Av. Litorânea, 50B, Calhau, São Luís</footer>
+<div class="fixo" id="fx"><a data-btn class="bt" href="#pedido">Montar meu pedido</a></div>
+<script src="kit.js" defer></script>
+<script>(function(){var f=document.getElementById('fx');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})()</script>
+</body></html>
